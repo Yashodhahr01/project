@@ -1,0 +1,6 @@
+{
+  "name": "BlinkMorse",
+  "description": "Eye blink to text assistive communication system using Morse code, live webcam tracking, audio feedback, and speech synthesis.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
